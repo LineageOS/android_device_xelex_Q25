@@ -16,6 +16,9 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/keylayout/Q25_keyboard.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/Q25_keyboard.kl \
     $(LOCAL_PATH)/configs/keychars/Q25_keyboard.kcm:$(TARGET_COPY_OUT_VENDOR)/usr/keychars/Q25_keyboard.kcm
 
+PRODUCT_PACKAGES += \
+    Q25KeyboardLayout
+
 # Overlays
 PRODUCT_PACKAGES += \
     SystemUIOverlayTarget
