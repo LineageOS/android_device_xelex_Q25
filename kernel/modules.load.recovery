@@ -1,4 +1,4 @@
-mtk_touchscreen_hodafonehw.ko
+synaptics_dsx.ko
 mkp.ko
 bootprof.ko
 dbgtop-drm.ko
@@ -10,7 +10,7 @@ monitor_hang.ko
 mtk_printk_ctrl.ko
 log_store.ko
 nvmem_mtk-devinfo.ko
-panel-q20-hd720-lcm-dsi-vdo.ko
+panel-innolux-pd035sc-01a.ko
 mtk_wdt.ko
 sec-rng.ko
 device-apc-common.ko
@@ -164,7 +164,6 @@ mtk_rpmsg_mbox.ko
 mtk-mbox.ko
 mtk_tinysys_ipi.ko
 upm6722.ko
-hodafone_battery.ko
 clk-disable-unused.ko
 mtk-pm-domain-disable-unused.ko
 sec.ko

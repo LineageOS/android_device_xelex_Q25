@@ -1,4 +1,4 @@
-mtk_touchscreen_hodafonehw.ko
+synaptics_dsx.ko
 leds-gpio.ko
 zsmalloc.ko
 zram.ko
