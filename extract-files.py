@@ -20,6 +20,11 @@ namespace_imports = [
 ]
 
 blob_fixups: blob_fixups_user_type = {
+    'vendor/etc/audio_device.xml': blob_fixup()
+        .regex_replace(
+            r'(<path name="builtin_Mic_(?:Mic1|SingleMic)" value="turnon">(?:\s*<kctl [^>]*>)*?\s*<kctl name="PGA L Mux" value=")AIN2("\s*/>\s*<kctl name="PGA R Mux" value=")AIN2(")',
+            r'\1AIN0\2AIN0\3',
+        ),
     (
         'vendor/lib64/lib3a.flash.so',
         'vendor/lib64/lib3a.ae.stat.so',
