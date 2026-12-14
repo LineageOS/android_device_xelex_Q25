@@ -1,4 +1,4 @@
-# All unpinned blobs below are extracted from Xelex/Xelex10_Ultra/Xelex10_Ultra:14/20240427/UP1v:user/release-keys - 20260326 release
+# All unpinned blobs below are extracted from Xelex/Xelex10_Ultra/Xelex10_Ultra:14/20240427/UP1v:user/release-keys - 20261211 release
 
 # Audio
 vendor/etc/audio_param/AudioParamOptions_vext.xml
