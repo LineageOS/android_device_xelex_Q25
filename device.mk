@@ -10,6 +10,10 @@ $(call inherit-product, device/xelex/mt6789-common/common.mk)
 PRODUCT_AAPT_CONFIG := normal
 PRODUCT_AAPT_PREF_CONFIG := hdpi
 
+# Boot animation
+TARGET_SCREEN_HEIGHT := 720
+TARGET_SCREEN_WIDTH := 720
+
 # Keylayout
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/idc/Q25_keyboard.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/Q25_keyboard.idc \
