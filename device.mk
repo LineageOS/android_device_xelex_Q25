@@ -14,6 +14,10 @@ PRODUCT_AAPT_PREF_CONFIG := hdpi
 TARGET_SCREEN_HEIGHT := 720
 TARGET_SCREEN_WIDTH := 720
 
+# Init
+PRODUCT_PACKAGES += \
+    init.Q25.rc
+
 # Keylayout
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/idc/Q25_keyboard.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/Q25_keyboard.idc \
@@ -25,6 +29,7 @@ PRODUCT_PACKAGES += \
 
 # Overlays
 PRODUCT_PACKAGES += \
+    FrameworksResOverlayQ25 \
     SystemUIOverlayTarget
 
 # Soong namespaces
