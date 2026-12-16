@@ -16,6 +16,23 @@
       "message": "Works fine as tested on Q25",
       "revId": "eacfa626bf49b053375e116e6f9591a564176602",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3f2c0d8c_777a9081",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34519
+      },
+      "writtenOn": "2026-12-16T06:07:57Z",
+      "side": 1,
+      "message": "These sepolicies, init nd overlay changes can be moved to common, if P26 which uses the common tree is byte-identical",
+      "revId": "eacfa626bf49b053375e116e6f9591a564176602",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
