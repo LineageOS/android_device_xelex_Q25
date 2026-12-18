@@ -1,2 +1,5 @@
 # Touchscreen
 genfscon sysfs /devices/platform/soc/11e00000.i2c/i2c-0/0-0067/synaptics_dsx.0/wake_gesture    u:object_r:sysfs_touchpanel:s0
+
+# Trackpad
+genfscon sysfs /devices/platform/soc/1101a000.i2c/i2c-6/6-001f/trackpad_mode    u:object_r:sysfs_trackpad:s0
