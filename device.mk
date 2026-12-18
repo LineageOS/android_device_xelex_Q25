@@ -30,8 +30,10 @@ PRODUCT_PACKAGES += \
 
 # Overlays
 PRODUCT_PACKAGES += \
+    DeviceSettingsResOverlayQ25 \
     FrameworksResOverlayQ25 \
     LineageSDKResDevice \
+    SettingsResOverlayQ25 \
     SystemUIOverlayTarget
 
 # Soong namespaces

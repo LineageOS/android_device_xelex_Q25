@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="config_navigationModeNode" translatable="false">/sys/devices/platform/soc/1101a000.i2c/i2c-6/6-001f/trackpad_mode</string>
+
+    <string-array name="config_navigationModes" translatable="false">
+        <item>dpad</item>
+        <item>cursor</item>
+        <item>scroll</item>
+    </string-array>
+
+    <string-array name="config_navigationModeValues" translatable="false">
+        <item>dpad</item>
+        <item>cursor</item>
+        <item>scroll</item>
+    </string-array>
+</resources>

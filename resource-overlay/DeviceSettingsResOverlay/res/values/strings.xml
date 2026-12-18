@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="keyboard_settings_title">Trackpad</string>
+    <string name="setupwizard_title">Trackpad navigation</string>
+    <string name="setupwizard_summary">The trackpad can move focus, a pointer or scroll pages. Choose how it behaves below. You can change this later in Settings.</string>
+</resources>
