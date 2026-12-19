@@ -1,7 +1,0 @@
-#
-# SPDX-FileCopyrightText: The LineageOS Project
-# SPDX-License-Identifier: Apache-2.0
-#
-
-on property:vendor.touch.double_tap_to_wake=*
-    write /sys/devices/platform/soc/11e00000.i2c/i2c-0/0-0067/synaptics_dsx.0/wake_gesture ${vendor.touch.double_tap_to_wake}

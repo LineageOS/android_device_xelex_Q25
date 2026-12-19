@@ -14,10 +14,6 @@ PRODUCT_AAPT_PREF_CONFIG := hdpi
 TARGET_SCREEN_HEIGHT := 720
 TARGET_SCREEN_WIDTH := 720
 
-# Init
-PRODUCT_PACKAGES += \
-    init.Q25.rc
-
 # Keylayout
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/idc/touch_display.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/touch_display.idc \
@@ -31,7 +27,6 @@ PRODUCT_PACKAGES += \
 # Overlays
 PRODUCT_PACKAGES += \
     DeviceSettingsResOverlayQ25 \
-    FrameworksResOverlayQ25 \
     LineageSDKResDevice \
     SettingsResOverlayQ25 \
     SystemUIOverlayTarget
